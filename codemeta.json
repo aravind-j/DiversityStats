@@ -4,17 +4,23 @@
   "identifier": "DiversityStats",
   "description": "Provides a comprehensive framework for analyzing diversity from frequency/abundance count data. Implements a wide range of classical and entropy-based diversity indices, including Berger-Parker, Simpson (and related variants), Shannon, Brillouin, McIntosh, Margalef, Menhinick and Smith-Wilson. Supports permutation-based hypothesis tests for comparing groups with respect to diversity (global and pairwise comparisons), as well as confidence interval estimation using multiple bootstrap methods. Includes functionality for generating diversity profiles based on parametric families such as Hill numbers, Rényi entropy, and Tsallis entropy. The methods are applicable to ecological community data (species abundance counts) and genetic or phenotypic class frequency data.",
   "name": "DiversityStats: Diversity Indices with Statistical Inference",
-  "relatedLink": "https://aravind-j.github.io/DiversityStats/",
+  "relatedLink": ["https://cran.r-project.org/package=DiversityStats", "https://doi.org/10.5281/zenodo.20056661", "https://aravind-j.github.io/DiversityStats/", "https://CRAN.R-project.org/package=DiversityStats"],
   "codeRepository": "https://github.com/aravind-j/DiversityStats",
   "issueTracker": "https://github.com/aravind-j/DiversityStats/issues",
   "license": "https://spdx.org/licenses/GPL-2.0",
-  "version": "0.1.0",
+  "version": "0.1.0.9000",
   "programmingLanguage": {
     "@type": "ComputerLanguage",
     "name": "R",
     "url": "https://r-project.org"
   },
-  "runtimePlatform": "R Under development (unstable) (2026-04-26 r89963 ucrt)",
+  "runtimePlatform": "R Under development (unstable) (2026-07-18 r90277 ucrt)",
+  "provider": {
+    "@id": "https://cran.r-project.org",
+    "@type": "Organization",
+    "name": "Comprehensive R Archive Network (CRAN)",
+    "url": "https://cran.r-project.org"
+  },
   "author": [
     {
       "@type": "Person",
@@ -230,7 +236,7 @@
     },
     "SystemRequirements": null
   },
-  "fileSize": "504.578KB",
+  "fileSize": "500.233KB",
   "citation": [
     {
       "@type": "SoftwareSourceCode",
@@ -255,11 +261,12 @@
         }
       ],
       "name": "DiversityStats: Diversity Indices with Statistical Inference",
-      "description": "R package version 0.1.0 https://aravind-j.github.io/DiversityStats/"
+      "description": "R package version 0.1.0.9000 https://aravind-j.github.io/DiversityStats/ https://CRAN.R-project.org/package=DiversityStats"
     }
   ],
   "releaseNotes": "https://github.com/aravind-j/DiversityStats/blob/main/NEWS.md",
   "readme": "https://github.com/aravind-j/DiversityStats/blob/master/README.md",
+  "contIntegration": "https://github.com/aravind-j/DiversityStats/actions",
   "developmentStatus": ["https://www.repostatus.org/#wip", "https://lifecycle.r-lib.org/articles/stages.html#maturing"],
   "keywords": ["diversity-measures", "hill-number", "permutation-test", "renyi-entropy", "shannon-entropy", "tsallis-entropy", "berger-parker", "bootstrap-ci", "brillouin-index", "diversity-indices", "diversity-profile", "gini-simpson", "margalefs-richness", "mcintosh-diversity", "menhinicks-richness", "shannon-weaver", "shannon-wiener", "simpsons-index", "smith-and-wilson-evenness"]
 }
