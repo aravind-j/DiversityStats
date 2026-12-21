@@ -67,7 +67,7 @@
 #'           "ANGB", "CUAL9M", "LVC9M", "TNPR9M", "PL9M", "STRP", "STRC",
 #'           "PSTR")
 #'
-#' # Conver '#t qualitative data columns to factor
+#' # Convert qualitative data columns to factor
 #' pdata[, qual] <- lapply(pdata[, qual], as.factor)
 #'
 #' str(pdata)
